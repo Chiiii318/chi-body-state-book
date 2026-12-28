@@ -1,0 +1,11 @@
+{
+  "display_name": "身体状态册",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Chi",
+  "version": "0.6.0",
+  "homePage": "https://github.com/Chiiii318/chi-body-state-book"
+}
