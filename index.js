@@ -1,3 +1,4 @@
+(()=>{
 ;(()=>{const _mk=()=>{const _pd=window.parent?.document||document;if(_pd.getElementById('bsb-ball'))return;const b=_pd.createElement('button');b.id='bsb-ball';b.textContent='◐';b.title='身体状态册';
 b.style.cssText='position:fixed;right:14px;bottom:96px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.82);backdrop-filter:blur(12px);color:#111;font-size:20px;z-index:99999;box-shadow:0 4px 16px rgba(0,0,0,.12)';
 b.onclick=()=>{let bd=(window.parent?.document||document).getElementById('body-state-book-backdrop');const l=(window.parent?.document||document).getElementById('body-state-book-launcher');
@@ -775,3 +776,5 @@ window.__bsbInit=()=>init();
 }catch(e){console.error('[身体状态册]',e);alert('身体状态册报错：'+e.message);}
 
 try{eventOn(getButtonEvent('身体状态册'),()=>{const bd=(window.parent?.document||document).getElementById('body-state-book-backdrop');if(!bd&&window.__bsbInit){window.__bsbInit();bd=_pd.getElementById('body-state-book-backdrop');}if(bd){bd.classList.add('is-open');(window.parent?.document||document).body.classList.add('bsb-lock-scroll');}});}catch(e){console.error(e);}
+
+})();

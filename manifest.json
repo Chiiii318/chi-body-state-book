@@ -7,5 +7,7 @@
   "css": "style.css",
   "author": "Chi",
   "version": "0.6.0",
-  "homePage": "https://github.com/Chiiii318/chi-body-state-book"
+  "homePage": "https://github.com/Chiiii318/chi-body-state-book",
+  "auto_update": true,
+  "dependencies": []
 }
