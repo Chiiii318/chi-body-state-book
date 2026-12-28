@@ -1,13 +1,12 @@
 {
-  "display_name": "身体状态册",
-  "loading_order": 50,
-  "requires": [],
-  "optional": [],
-  "js": "index.js",
-  "css": "style.css",
-  "author": "Chi",
-  "version": "0.6.0",
-  "homePage": "https://github.com/Chiiii318/chi-body-state-book",
+  "author": "Chi & Muse",
   "auto_update": true,
-  "dependencies": []
+  "css": "style.css",
+  "display_name": "身体状态册",
+  "homePage": "https://github.com/Chiiii318/chi-body-state-book",
+  "js": "index.js",
+  "loading_order": 100,
+  "optional": [],
+  "requires": [],
+  "version": "0.6.1"
 }
