@@ -437,7 +437,7 @@ function importBackup(file) {
   reader.readAsText(file);
 }
 
-function render() {
+function renderBaseOld() {
   if(!root) return;
   const m=meta();
   if(!activeNpcId || !m.npcs.some(n=>n.id===activeNpcId)) activeNpcId=m.npcs[0]?.id||'';
